@@ -1,7 +1,7 @@
 # AETHER X Governed Intelligence — Enterprise Integration Model
 
 **Classification:** `PUBLIC · NON-CONFIDENTIAL · NON-ENABLING`  
-**Organization:** AETHER X GLOBAL — currently under formation
+**Organization:** AETHER X GLOBAL
 
 ---
 

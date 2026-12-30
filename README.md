@@ -324,7 +324,7 @@ This Governed Intelligence repository does **not** duplicate or serve as the sou
 
 ## AETHER X GLOBAL
 
-AETHER X GLOBAL is a **multidisciplinary research and technology company currently under formation**, operating at the intersection of financial markets, artificial intelligence, advanced computing and applied research.
+AETHER X GLOBAL is a **multidisciplinary research and technology company**, operating at the intersection of financial markets, artificial intelligence, advanced computing and applied research.
 
 The broader portfolio includes financial-markets technology and quantitative research, AETHER X Quantum, AX-OS, AETHER Intelligence Core (AIC), AETHER X Research and Governed Intelligence, each with its own disclosed maturity state.
 

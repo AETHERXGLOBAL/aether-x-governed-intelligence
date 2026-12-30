@@ -1,7 +1,7 @@
 # AETHER X Governed Intelligence — Technology Overview
 
 **Classification:** `PUBLIC · NON-CONFIDENTIAL · NON-ENABLING`  
-**Organization:** AETHER X GLOBAL — currently under formation
+**Organization:** AETHER X GLOBAL
 
 **Portfolio context:** AETHER X GLOBAL is a multidisciplinary research and technology company operating across financial markets, artificial intelligence, advanced computing and applied research. AETHER X Governed Intelligence is the current flagship public enterprise-technology initiative within that broader portfolio.
 
